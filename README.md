@@ -1,4 +1,4 @@
-# proje
+# BioAssay
 
 A collection of various subtle and not-so-subtle shell tweaks that will slowly drive people insane.
 
